@@ -167,11 +167,10 @@ class RefreshEngine:
             return r
 
     def _stage_rows(self, rows: list[dict], head: int, commit: bool) -> None:
-        """半截态专用：把已完成步骤的行物理写入（摘要步失败前的脏投影）。"""
+        """只写入已完成步骤的行，不改摘要。"""
         self.conn.execute("DELETE FROM vpt_proj_rows")
         self.conn.executemany(
             "INSERT INTO vpt_proj_rows(kind,ref_id,state,detail,ledger_ver) VALUES (?,?,?,?,?)",
             [(r["kind"], r["ref_id"], r["state"], r["detail"], head) for r in rows],
         )
-        # 故意不更新 vpt_summary、不推进水位——这正是「脏半截态」
         self.proj.mark_refreshing(1)
