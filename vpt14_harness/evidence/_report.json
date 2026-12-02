@@ -1,0 +1,64 @@
+{
+  "夹具编号": "VPT-14",
+  "总数": 8,
+  "通过": 8,
+  "失败": 0,
+  "明细": [
+    {
+      "编号": "VPT-14-01",
+      "题名": "投影滞后夹具制造",
+      "结果": "通过",
+      "断言": 9,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-01.json"
+    },
+    {
+      "编号": "VPT-14-02",
+      "题名": "改会话态未刷",
+      "结果": "通过",
+      "断言": 6,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-02.json"
+    },
+    {
+      "编号": "VPT-14-03",
+      "题名": "改凭证态未刷",
+      "结果": "通过",
+      "断言": 7,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-03.json"
+    },
+    {
+      "编号": "VPT-14-04",
+      "题名": "刷新与开闸并发半截",
+      "结果": "通过",
+      "断言": 6,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-04.json"
+    },
+    {
+      "编号": "VPT-14-05",
+      "题名": "半截刷新回滚",
+      "结果": "通过",
+      "断言": 47,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-05.json"
+    },
+    {
+      "编号": "VPT-14-06",
+      "题名": "听册面刷新后纠投影",
+      "结果": "通过",
+      "断言": 9,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-06.json"
+    },
+    {
+      "编号": "VPT-14-07",
+      "题名": "听投影不得静默改册面",
+      "结果": "通过",
+      "断言": 6,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-07.json"
+    },
+    {
+      "编号": "VPT-14-08",
+      "题名": "灯证权威分账与全旁读",
+      "结果": "通过",
+      "断言": 9,
+      "证据": "/workspace/vpt14_harness/evidence/VPT-14-08.json"
+    }
+  ]
+}

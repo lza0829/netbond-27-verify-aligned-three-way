@@ -1,0 +1,406 @@
+{
+  "夹具编号": "VPT-14",
+  "听册面臂": {
+    "夹具编号": "VPT-14",
+    "臂": "听册面臂",
+    "真源策略": "LEDGER",
+    "摘要卡片": {
+      "在册设备": 2,
+      "开闸中会话": 2,
+      "有效凭证": 1,
+      "在线灯亮": 0,
+      "proj_version": 2,
+      "ledger_head": 15,
+      "真源": "册面现读",
+      "臂": "听册面臂",
+      "滞后标": {
+        "滞后": true,
+        "投影水位": 13,
+        "册面水位": 15,
+        "半截态": false,
+        "落后量": 2
+      }
+    },
+    "册面现读": {
+      "水位": 15,
+      "会话": [
+        {
+          "id": 1,
+          "device_id": 1,
+          "status": "握手中"
+        },
+        {
+          "id": 2,
+          "device_id": 2,
+          "status": "握手中"
+        }
+      ],
+      "凭证": [
+        {
+          "id": 1,
+          "device_id": 1,
+          "token_ver": 1,
+          "status": "有效"
+        },
+        {
+          "id": 2,
+          "device_id": 2,
+          "token_ver": 1,
+          "status": "已收回"
+        },
+        {
+          "id": 3,
+          "device_id": 2,
+          "token_ver": 2,
+          "status": "已收回"
+        }
+      ],
+      "设备": [
+        {
+          "id": 1,
+          "join_state": "待入网"
+        },
+        {
+          "id": 2,
+          "join_state": "已入网"
+        }
+      ]
+    },
+    "配网闸旁读": [
+      {
+        "id": 1,
+        "device_id": 1,
+        "status": "握手中",
+        "detail": "凭证已下发，待握手"
+      },
+      {
+        "id": 2,
+        "device_id": 2,
+        "status": "握手中",
+        "detail": "凭证已下发，待握手"
+      }
+    ],
+    "凭证匣旁读": [
+      {
+        "id": 1,
+        "device_id": 1,
+        "token_ver": 1,
+        "status": "有效"
+      },
+      {
+        "id": 2,
+        "device_id": 2,
+        "token_ver": 1,
+        "status": "已收回"
+      },
+      {
+        "id": 3,
+        "device_id": 2,
+        "token_ver": 2,
+        "status": "已收回"
+      }
+    ],
+    "在线灯旁读": [
+      {
+        "device_id": 1,
+        "lamp": "熄",
+        "updated_at": "T0003",
+        "投影灯态": "熄",
+        "灯证拧花": false
+      },
+      {
+        "device_id": 2,
+        "lamp": "熄",
+        "updated_at": "T0015",
+        "投影灯态": "亮",
+        "灯证拧花": true
+      }
+    ],
+    "握手轨旁读": [
+      {
+        "id": 1,
+        "session_id": 1,
+        "step_no": 1,
+        "result": "通过"
+      },
+      {
+        "id": 2,
+        "session_id": 2,
+        "step_no": 1,
+        "result": "通过"
+      },
+      {
+        "id": 3,
+        "session_id": 2,
+        "step_no": 2,
+        "result": "通过"
+      },
+      {
+        "id": 4,
+        "session_id": 2,
+        "step_no": 3,
+        "result": "通过"
+      }
+    ],
+    "轮换口旁读": [
+      {
+        "id": 1,
+        "device_id": 2,
+        "old_cred_id": 2,
+        "new_cred_id": 3,
+        "status": "已完成"
+      }
+    ],
+    "回退痕旁读": {
+      "真源回退痕": [],
+      "刷新回退痕": []
+    },
+    "滞后标": {
+      "滞后": true,
+      "投影水位": 13,
+      "册面水位": 15,
+      "半截态": false,
+      "落后量": 2
+    },
+    "投影指纹": "883ea2d3ef47f0df",
+    "刷新回执": [
+      {
+        "seq": 1,
+        "result": "刷成功",
+        "pin_head": 5,
+        "applied_head": 5,
+        "changed_rows": 5,
+        "failed_step": null,
+        "detail": "重算5行·版本1·漂移=否"
+      },
+      {
+        "seq": 2,
+        "result": "刷成功",
+        "pin_head": 13,
+        "applied_head": 13,
+        "changed_rows": 14,
+        "failed_step": null,
+        "detail": "重算14行·版本2·漂移=否"
+      }
+    ]
+  },
+  "听投影臂": {
+    "夹具编号": "VPT-14",
+    "臂": "听投影臂",
+    "真源策略": "PROJECTION",
+    "摘要卡片": {
+      "id": 1,
+      "在册设备": 2,
+      "开闸中会话": 2,
+      "有效凭证": 2,
+      "在线灯亮": 1,
+      "proj_version": 2,
+      "ledger_head": 13,
+      "真源": "已落投影",
+      "臂": "听投影臂",
+      "滞后标": {
+        "滞后": true,
+        "投影水位": 13,
+        "册面水位": 15,
+        "半截态": false,
+        "落后量": 2
+      }
+    },
+    "册面现读": {
+      "水位": 15,
+      "会话": [
+        {
+          "id": 1,
+          "device_id": 1,
+          "status": "握手中"
+        },
+        {
+          "id": 2,
+          "device_id": 2,
+          "status": "握手中"
+        }
+      ],
+      "凭证": [
+        {
+          "id": 1,
+          "device_id": 1,
+          "token_ver": 1,
+          "status": "有效"
+        },
+        {
+          "id": 2,
+          "device_id": 2,
+          "token_ver": 1,
+          "status": "已收回"
+        },
+        {
+          "id": 3,
+          "device_id": 2,
+          "token_ver": 2,
+          "status": "已收回"
+        }
+      ],
+      "设备": [
+        {
+          "id": 1,
+          "join_state": "待入网"
+        },
+        {
+          "id": 2,
+          "join_state": "已入网"
+        }
+      ]
+    },
+    "配网闸旁读": [
+      {
+        "id": 1,
+        "device_id": "设备1·窗120s·凭证已下发，待握手",
+        "status": "握手中",
+        "detail": "设备1·窗120s·凭证已下发，待握手",
+        "_src": "投影行"
+      },
+      {
+        "id": 2,
+        "device_id": "设备2·窗120s·凭证已下发，待握手",
+        "status": "握手中",
+        "detail": "设备2·窗120s·凭证已下发，待握手",
+        "_src": "投影行"
+      }
+    ],
+    "凭证匣旁读": [
+      {
+        "id": 1,
+        "status": "有效",
+        "detail": "设备1·v1·home-edge",
+        "_src": "投影行"
+      },
+      {
+        "id": 2,
+        "status": "已收回",
+        "detail": "设备2·v1·home-edge",
+        "_src": "投影行"
+      },
+      {
+        "id": 3,
+        "status": "有效",
+        "detail": "设备2·v2·home-edge-new",
+        "_src": "投影行"
+      }
+    ],
+    "在线灯旁读": [
+      {
+        "device_id": 1,
+        "lamp": "熄",
+        "updated_at": "T0003",
+        "投影灯态": "熄",
+        "灯证拧花": false
+      },
+      {
+        "device_id": 2,
+        "lamp": "熄",
+        "updated_at": "T0015",
+        "投影灯态": "亮",
+        "灯证拧花": true
+      }
+    ],
+    "握手轨旁读": [
+      {
+        "id": 1,
+        "session_id": 1,
+        "step_no": 1,
+        "result": "通过"
+      },
+      {
+        "id": 2,
+        "session_id": 2,
+        "step_no": 1,
+        "result": "通过"
+      },
+      {
+        "id": 3,
+        "session_id": 2,
+        "step_no": 2,
+        "result": "通过"
+      },
+      {
+        "id": 4,
+        "session_id": 2,
+        "step_no": 3,
+        "result": "通过"
+      }
+    ],
+    "轮换口旁读": [
+      {
+        "id": 1,
+        "device_id": 2,
+        "old_cred_id": 2,
+        "new_cred_id": 3,
+        "status": "已完成"
+      }
+    ],
+    "回退痕旁读": {
+      "真源回退痕": [],
+      "刷新回退痕": []
+    },
+    "滞后标": {
+      "滞后": true,
+      "投影水位": 13,
+      "册面水位": 15,
+      "半截态": false,
+      "落后量": 2
+    },
+    "投影指纹": "883ea2d3ef47f0df",
+    "刷新回执": [
+      {
+        "seq": 1,
+        "result": "刷成功",
+        "pin_head": 5,
+        "applied_head": 5,
+        "changed_rows": 5,
+        "failed_step": null,
+        "detail": "重算5行·版本1·漂移=否"
+      },
+      {
+        "seq": 2,
+        "result": "刷成功",
+        "pin_head": 13,
+        "applied_head": 13,
+        "changed_rows": 14,
+        "failed_step": null,
+        "detail": "重算14行·版本2·漂移=否"
+      }
+    ]
+  },
+  "真源分叉断言": [
+    {
+      "对象": "凭证3",
+      "听册面结论": "已收回",
+      "听投影结论": "有效",
+      "相反可核": true,
+      "双真源错账": false,
+      "册面旁证": {
+        "册面行": {
+          "id": 3,
+          "device_id": 2,
+          "session_id": null,
+          "ssid": "home-edge-new",
+          "token_ver": 2,
+          "status": "已收回",
+          "issued_at": "T0011",
+          "revoked_at": "T0014"
+        },
+        "水位": 15
+      },
+      "投影旁证": {
+        "投影行": {
+          "kind": "凭证",
+          "ref_id": 3,
+          "state": "有效",
+          "detail": "设备2·v2·home-edge-new",
+          "ledger_ver": 13
+        },
+        "投影水位": 13
+      }
+    }
+  ]
+}

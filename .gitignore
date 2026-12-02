@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / 前端
+node_modules/
+dist/
+
+# 运行数据与临时证据外产物
+data/
+*.db
+*.db-wal
+*.db-shm
